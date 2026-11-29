@@ -61,6 +61,10 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-11-29 (10:00 to 10:30: a chat session; code mode)
+
+- The owner asked to deepen the plan and whether there are calculators "with code mode". Code mode is a way agents use tools (a typed API made from a server's schema), not a kind of calculator. Two consequences, agreed by the owner: library results are what an agent writing code gets (one sentence in the round's report), and a new check, usable by code (output schema, number and unit as fields, failures marked as errors), in the week of 7 December. Eight new candidates listed, not tried. `measure/docs/2026-11-29-code-mode.md` (+ `.ru.md`), plan updated, measure pull request 61. Nothing in `bench/`, `pairs/` or `tools/`.
+
 ### 2026-11-28 (18:22 to 19:10: a chat session; the census)
 
 - The owner asked why only 17 tools; then said yes to a census. `measure/docs/2026-11-28-census.md` (+ `.ru.md`, measure pull request 59). npm (ten searches), PyPI (all 951 882 names, then summaries) and the official MCP registry (through the fetch tool; the shell cannot reach it). Eleven npm servers installed without install scripts in `/tmp/cen_npm` and asked three control questions; eight start. About 8 servers and 15 libraries are worth adding (bench to about 40); order written as a plan step, after the round.
