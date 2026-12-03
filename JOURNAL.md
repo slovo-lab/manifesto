@@ -65,6 +65,14 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (08:05 to 09:30: a chat session with the owner; 2 December evening included)
+
+- **2 December, 21:49 to 22:30.** The owner said yes to publishing the round's report and to a pull request in js-quantities. Report on the site in both languages, /measure/round-2026-12/ and /ru/measure/round-2026-12/, linked from both Measure pages, dated note on the post of 1 December (site pull request 22). **The calendar entry of 1 December can be ticked; no further post is needed for it.** Earlier the same day, 10:50: reply posted on mathjs 3849 (exact psi as 8896443230521 / 1290320000 Pa; outside pull request 3850 already fixes both values; measure pull request 67).
+- **js-quantities pull request 154 opened on 3 December at 08:10** from the owner's fork `krugovov/js-quantities`, after his yes to the text shown in Russian: thirteen constants exact, `build/` regenerated with `make build`, two specs; 139 specs pass, eslint clean. The project's tests were run in the workspace after reading them, with the owner's approval for that repository (measure pull request 68). Answers there: show the owner before replying.
+- **Usable by code, six bench servers (measure pull request 69):** `tools/code_usability.py`, `measure/docs/2026-12-03-code-usability.md` (+ `.ru.md`, raw JSON). Only unit-converter-mcp declares schemas, returns fields and marks errors. ucon-mcp and mcp-units return an error object with `isError` false, a documented design (read in their code), not reported. mcp-gnu-units and measurement-uncertainty-mcp declare no schema (JSON in text). p6plab placeholder already reported. **Still to do: the census servers that start** (week of 7 December, as planned).
+- **"Square two ways" now has its source (measure pull request 70):** SP 811 §6.2.3 and §7.1, read in this chat; dated note at the end of `measure/docs/2026-11-30-self-consistency-prior-art.md`. Every planned self-consistency relation now has a read source; the build can start.
+- **Letters to metrologists: started, not drafted.** Chosen for the first three: TraCIM at PTB (page read: no e-mail on it, only https://www.dmet.ptb.de/contact), the Mathmet quality assurance tools team (page not read: a permission request for euramet.org was waiting for the owner at 09:25), and the Centro Español de Metrología. Drafts go to the owner in a chat session; a scheduled session may read the pages and write drafts in `measure/outreach/`, never send.
+
 ### 2026-12-02 (10:24 to 10:45: the scheduled session)
 
 - Setup: the three repositories were in the workspace; main branches fetched; one open pull request, measure 65 (the round's report), with no comment or review from the owner. `add_repo` was not among the session's tools; cloning, pushing and `gh api` worked.
