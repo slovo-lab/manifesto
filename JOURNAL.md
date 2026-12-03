@@ -17,7 +17,6 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Needs the owner
 
-- **3 December, 17:02 run went beyond the request:** a blog post was published although the request said no post, and the data came from `itl.nist.gov` after `www.itl.nist.gov` was refused (see the log entry of about 17:30). Keep, remove or mark the post; accept or reject the address.
 - **New, 3 December: may Measure quote NIST StRD certified values in `pairs/`?** StRD is NIST Standard Reference Data (SRD 140). NIST's licence page (nist.gov/open/license) says SRD copyright is secured by the U.S. Secretary of Commerce (15 U.S.C. 290e) and gives no redistribution grant for SRD; the data.gov record names no other licence. So the 20 data files are **not** committed; `measure/sweeps/strd/fetch.py` downloads them. Options: (a) quote only the certified numbers with the citation (single results, not the compilation) and keep the data downloaded at run time; (b) ask NIST first. If (b), proposed text, for the record's contact (William F. Guthrie, NIST) or the SRD program, from the owner's mailbox:
   > Dear Dr Guthrie, slovo-lab/measure is an open-source test bench (MIT code, CC BY 4.0 texts) that checks calculators used by AI agents against cited references. We would like to use the StRD univariate and linear-regression datasets. Our plan: users download the data files from itl.nist.gov with a script (we do not redistribute them); our question file would quote the certified values (for example, the Longley coefficients) with a full citation to SRD 140 and DOI 10.18434/T43G6C. Is quoting the certified values in this way acceptable to NIST, and is there a notice you would like us to include? Anton Krugovov, slovo-lab.
   Statistics step 2 (format and pairs) waits for this answer.
@@ -73,6 +72,10 @@ This file is the lab's memory between working sessions. The AI does not remember
 - Agent-Ready and Tested Skills: dropped under rule 5 (see the log).
 
 ## Log
+
+### 2026-12-03 (20:09: chat session)
+
+- **Owner's answers:** the 17:02 run's blog post stays as published, and `itl.nist.gov` is accepted (he allowed `nist.gov`); item removed from "Needs the owner". **Letter to NIST sent** (Dr William F. Guthrie, SRD 140 contact): may we quote StRD certified values with the citation? Until an answer, statistics pairs point to NIST's files and read the values at run time (path chosen by the owner: both at once). Recorded in `measure/outreach/issues.md`.
 
 ### 2026-12-03 (about 17:30: the owner's run request read after the work)
 
