@@ -69,6 +69,11 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (16:06 to 17:00: the same chat session, continued)
+
+- The owner accepted **SWIL 2** for the Mathmet QA plan. Closed the same evening: `measure/REQUIREMENTS.md` (+ru; nine user and twelve functional requirements, traceability table; **DRAFT until the owner approves it**; measure pull request 80); `measure/DESIGN.md` (+ru; block diagram, parts, coding rules, review); `bench.__version__` = 0.2.0.dev0 printed in every report; `tools/round.py` records `code_commit` and `measure_version`; tests for these and for `tools/code_usability.py` (measure pull request 81; 206 tests in the full environment).
+- **Tag `round-2026-12` not pushed:** the session's proxy refused the tag push with HTTP 403 (not retried beyond once, not routed around). The owner can create it on GitHub (Releases, tag `round-2026-12`, target 95a12d3). Recorded in the QA note (measure pull request 82).
+
 ### 2026-12-03 (15:57 to 16:40: the same chat session, continued)
 
 - The owner attached the Mathmet QAT archive (v1.0.0, 21 MB; unpacked in the workspace, `/home/claude/qat`, only the software part read). **First draft of Measure against the Mathmet software QA plan** in `measure/docs/2026-12-03-mathmet-qa-plan.md` (measure pull request 79): proposed **SWIL 2** (criticality 2, complexity 2), five documentation gaps to close before 29 December: `REQUIREMENTS.md` with numbered user requirements and a traceability table, `DESIGN.md` with a block diagram and coding rules, `bench.__version__` printed in reports, the code commit in round results, a tag per round. **Waiting for the owner to accept the SWIL.** The archive's README gives the feedback address Mathmet@euramet.org, which answers the question in the letter to the chair.
