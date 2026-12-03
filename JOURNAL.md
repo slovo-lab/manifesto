@@ -69,6 +69,11 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (15:29 to 16:15: the same chat session, continued)
+
+- **Extension 2, first run (measure pull request 78):** seven self-consistency relations in `measure/pairs/relations.json` (format version 2), run on all 17 tools; the only failures are the known s·s of ucon and quantities. Note in `measure/docs/2026-12-03-relations.md`. Still to do: quart/fluid ounce and cup/tablespoon names in the adapters (read each tool's docs first), x − x, census servers, a relations table in the round of 4 January.
+- **Mathmet self-assessment: blocked on one download.** The quality assurance tools are a ZIP (`Quality_Assurance_Tools_1.0.0.zip`, version 1.0.0) on the Mathmet page; the software part is an interactive PDF that assigns an integrity level 1 to 4. Downloading needs the owner's yes; asked in the chat.
+
 ### 2026-12-03 (14:01 to 15:00: the same chat session, continued)
 
 - The owner said "делаем сейчас" to proposals 1 to 3 of `measure/docs/2026-12-03-tracim-metric.md`. Done in measure pull request 77: the 11 inexact references to 20 significant digits (FORMAT.md dated; **all 17 tools run on old and new pairs, no verdict changed**); `tools/sensitivity.py` and `pairs/sensitivity.json` (Type A from close readings: S about 130 and 32; most others 1 to 2); `tools/digits_lost.py --table`. **For the round of 4 January:** the report carries the digits-lost table beside pass/fail, and the announcement (by 29 December) mentions the `pairs/` change. GTC installed into `/home/claude/venv` from PyPI for the comparison.
