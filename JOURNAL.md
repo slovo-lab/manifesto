@@ -73,6 +73,15 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (22:12: chat session; the job for the scheduled session of Friday 4 December)
+
+- **The owner decided (22:12): statistics step 2 is done by the scheduled session on the morning of 4 December, before anything else in the calendar.** The job, in order, as far as one session allows:
+  1. Two new tasks in `measure/FORMAT.md` (version 2) and `tools/check_pairs.py`: `summary_statistics` (outputs `mean`, `standard_deviation` with n − 1, `lag1_autocorrelation`) and `linear_regression` (`coefficients`, `coefficient_standard_deviations`, `residual_standard_deviation`, `r_squared`). **Pairs do not copy NIST's data or certified values**: each pair names the StRD dataset and the quantity, and the reference is read at run time from the files that `sweeps/strd/fetch.py` downloads (the letter to NIST of 3 December asks whether quoting is allowed; until an answer, nothing is copied). Keep these pairs in their own file, not in `pairs/pairs.json`.
+  2. Adapters for libraries from PyPI and npm, each after reading the tool's documentation, adapters never calculate: NumPy, SciPy, statsmodels, pandas, Python `statistics`, simple-statistics. A tool without a function for a quantity answers `Unsupported`.
+  3. A first run on the 20 datasets with `tools/digits_lost.py --table`; results and a note in both languages in `measure/docs/`. Not a round; published apart from the units results.
+  4. Any apparent error in a tool: follow `REPORTING.md` (reproduce without the bench, read the docs, search issues) and put a draft under "Needs the owner". Send nothing.
+  The Friday week in review is still due. Servers (mcp-ols, rmcp, stats-compass-mcp, mcp-server-stats) come after the libraries, in a later session.
+
 ### 2026-12-03 (20:09: chat session)
 
 - **Owner's answers:** the 17:02 run's blog post stays as published, and `itl.nist.gov` is accepted (he allowed `nist.gov`); item removed from "Needs the owner". **Letter to NIST sent** (Dr William F. Guthrie, SRD 140 contact): may we quote StRD certified values with the citation? Until an answer, statistics pairs point to NIST's files and read the values at run time (path chosen by the owner: both at once). Recorded in `measure/outreach/issues.md`.
