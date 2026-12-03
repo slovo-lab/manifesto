@@ -69,6 +69,11 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (13:27 to 14:30: a chat session with the owner)
+
+- Answers read: convert-units 375 closed by pull request 376; mathjs 3849, gwhitney will put in the exact psi ratio; PTB (Dr Knaak) forwarded our letter, the TraCIM team answers early next week; CEM acknowledged (reference 26CONS0591). Recorded in `measure/outreach/issues.md` (measure pull request 75).
+- Read the TraCIM paper on reference data (Forbes, Smith, Kok, IMEKO 2015, TC21 415). New `tools/digits_lost.py` applies its metric P (digits lost) to the round of 1 December: unit-converter-mcp loses 3.56 digits on 90 km/h in m/s (inside 1e-12); **our 25 inexact references are printed to 12 digits, so the bench cannot resolve better than about 4 digits on them.** Four proposals for the owner in `measure/docs/2026-12-03-tracim-metric.md` (measure pull request 76). Nothing in `pairs/` changed.
+
 ### 2026-12-03 (10:24 to 10:45: the scheduled session)
 
 - Setup: three repositories already in the workspace; main fetched; no open pull requests. `add_repo` not among the tools; cloning, pushing and `gh api` worked. The journal did not yet have the three letters sent at 09:00 to 09:06 (they were only in `measure/outreach/issues.md`); added to "Current state".
