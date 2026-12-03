@@ -69,6 +69,10 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (14:01 to 15:00: the same chat session, continued)
+
+- The owner said "делаем сейчас" to proposals 1 to 3 of `measure/docs/2026-12-03-tracim-metric.md`. Done in measure pull request 77: the 11 inexact references to 20 significant digits (FORMAT.md dated; **all 17 tools run on old and new pairs, no verdict changed**); `tools/sensitivity.py` and `pairs/sensitivity.json` (Type A from close readings: S about 130 and 32; most others 1 to 2); `tools/digits_lost.py --table`. **For the round of 4 January:** the report carries the digits-lost table beside pass/fail, and the announcement (by 29 December) mentions the `pairs/` change. GTC installed into `/home/claude/venv` from PyPI for the comparison.
+
 ### 2026-12-03 (13:27 to 14:30: a chat session with the owner)
 
 - Answers read: convert-units 375 closed by pull request 376; mathjs 3849, gwhitney will put in the exact psi ratio; PTB (Dr Knaak) forwarded our letter, the TraCIM team answers early next week; CEM acknowledged (reference 26CONS0591). Recorded in `measure/outreach/issues.md` (measure pull request 75).
