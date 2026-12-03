@@ -69,6 +69,11 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (16:37 to 16:50: the same chat session, continued)
+
+- The owner approved `measure/REQUIREMENTS.md` ("Я все утверждаю"); status ISSUED (measure pull request 83). A one-page product description in Russian made for him as a doc ("Measure — описание продукта").
+- **Owner's decision: the paid direction is prepared now and sold after the round of 4 January.** Independence rule in `measure/ROUNDS.md` §6 (both languages): paid work never changes an open round; a payer's tool in a round is marked in the report for twelve months. February steps in `measure/PLAN.md` (measure pull request 84). Nothing is offered to anyone without the owner's yes.
+
 ### 2026-12-03 (16:06 to 17:00: the same chat session, continued)
 
 - The owner accepted **SWIL 2** for the Mathmet QA plan. Closed the same evening: `measure/REQUIREMENTS.md` (+ru; nine user and twelve functional requirements, traceability table; **DRAFT until the owner approves it**; measure pull request 80); `measure/DESIGN.md` (+ru; block diagram, parts, coding rules, review); `bench.__version__` = 0.2.0.dev0 printed in every report; `tools/round.py` records `code_commit` and `measure_version`; tests for these and for `tools/code_usability.py` (measure pull request 81; 206 tests in the full environment).
