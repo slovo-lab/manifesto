@@ -69,6 +69,11 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (16:52 to 17:10: the same chat session, continued)
+
+- **The owner chose statistics as the next field** (NIST StRD). Scope, census of 15 tools and steps: `measure/docs/2026-12-03-statistics-scope.md` (measure pull request 85).
+- **First job for the scheduled session of 4 December:** the owner allowed `nist.gov` in the allowed domains at about 17:00, but this older chat session still gets HTTP 403 from the proxy for `www.itl.nist.gov` (tried twice, not routed around). A new session should have it. Download, with `curl`, the 9 univariate files (`https://www.itl.nist.gov/div898/strd/univ/data/` Lew, Lottery, Mavro, Michelso, NumAcc1, NumAcc2, NumAcc3, NumAcc4, PiDigits, each `.dat`) and the 11 linear-regression files (`https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/` Norris, Pontius, NoInt1, NoInt2, Filip, Longley, Wampler1 to Wampler5, each `.dat`; check the exact paths on the StRD pages first) into `measure/sweeps/strd/data/`, with a `SOURCES.md` listing each URL, the date and the file's SHA-256. Recompute every certified value in exact arithmetic (fractions; square roots at 50 digits) and record agreement in `measure/sweeps/strd/check.py` and a test. **Do not write pairs or adapters yet**; that waits for the chat session. If the proxy still refuses, note it and stop.
+
 ### 2026-12-03 (16:37 to 16:50: the same chat session, continued)
 
 - The owner approved `measure/REQUIREMENTS.md` ("Я все утверждаю"); status ISSUED (measure pull request 83). A one-page product description in Russian made for him as a doc ("Measure — описание продукта").
