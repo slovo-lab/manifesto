@@ -69,6 +69,10 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-03 (15:57 to 16:40: the same chat session, continued)
+
+- The owner attached the Mathmet QAT archive (v1.0.0, 21 MB; unpacked in the workspace, `/home/claude/qat`, only the software part read). **First draft of Measure against the Mathmet software QA plan** in `measure/docs/2026-12-03-mathmet-qa-plan.md` (measure pull request 79): proposed **SWIL 2** (criticality 2, complexity 2), five documentation gaps to close before 29 December: `REQUIREMENTS.md` with numbered user requirements and a traceability table, `DESIGN.md` with a block diagram and coding rules, `bench.__version__` printed in reports, the code commit in round results, a tag per round. **Waiting for the owner to accept the SWIL.** The archive's README gives the feedback address Mathmet@euramet.org, which answers the question in the letter to the chair.
+
 ### 2026-12-03 (15:29 to 16:15: the same chat session, continued)
 
 - **Extension 2, first run (measure pull request 78):** seven self-consistency relations in `measure/pairs/relations.json` (format version 2), run on all 17 tools; the only failures are the known s·s of ucon and quantities. Note in `measure/docs/2026-12-03-relations.md`. Still to do: quart/fluid ounce and cup/tablespoon names in the adapters (read each tool's docs first), x − x, census servers, a relations table in the round of 4 January.
