@@ -81,6 +81,12 @@ This file is the lab's memory between working sessions. The AI does not remember
 
 ## Log
 
+### 2026-12-26 (Saturday, 18:12: a chat session; the owner said "запусти")
+
+- **First run of the statistics libraries** on the 20 NIST StRD datasets (measure pull request 90, `measure/docs/2026-12-26-strd-libraries.md`): seven libraries, nothing copied from NIST. Means and standard deviations are right everywhere. `numpy.polyfit(cov=True)` gives standard deviations 6 to 39 times too small on Filip without a warning; already NumPy issue 33154, so not reported. statsmodels `method="qr"` on the same set still to be checked against its documentation.
+- **The daily scheduled task has been switched off since 8 December** (last run 7 December). Not switched on again by this session; asked of the owner. So the calendar entries of 14 December (positions) and 21 to 24 December (time pairs, version 2 examples) were not started, and **the January announcement is due on Tuesday 29 December**.
+- Mailbox: ucon 395 and 397 closed by fixes; no answer found from TraCIM or NIST; **CEM's request of 4 December for a January meeting still has no reply from us**.
+
 ### 2026-12-07 (Monday, 10:23 to about 10:50: the scheduled session)
 
 - Setup: the three repositories were already in the workspace; main fetched, no other session working. No `add_repo` tool; cloning, pushing and `gh api` worked for the three lab repositories. Tools installed from `requirements-adapters.txt` and `npm ci` in a fresh environment (`/home/claude/venv`, workspace only).
